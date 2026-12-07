@@ -41,8 +41,8 @@ Results from a single held-out actor are noisy (60 clips), so the main study eva
 For test actor *t*, the validation actor is the previous actor (cyclic) and the other four train. Each actor is test exactly once and validation exactly once, no actor appears in two roles within a fold, and fold 6 is the original single split (actors 01-04 / 05 / 06). Out-of-fold predictions cover all 360 clips, with exactly one baseline, three ordered and three shuffled predictions per clip (and three per clip for each extra model).
 
 Design notes:
-- The six-fold study was **pre-specified before folds 1-5 were run** (`outputs/cv_plan_frozen.md`): primary metric = per-actor macro-F1 difference between the ordered and shuffled BiLSTM (mean over seeds), reported for all six actors with sign counts; accuracy secondary; fearful-class recall exploratory.
-- Later add-ons were each frozen in a separate file before running (`cv_mlp_plan_frozen.md`, `cv_mlp_ext300_plan_frozen.md`, `cv_bilstm_ext300_plan_frozen.md`) and are labelled **exploratory** below.
+- We fixed the six-fold evaluation plan after reviewing the initial results on validation Actor 05 and held-out Actor 06, and before fitting folds 1–5. Fold 6 reused the original held-out predictions. Each subsequent exploratory model comparison had its own plan, fixed before that comparison was run (`cv_mlp_plan_frozen.md`, `cv_mlp_ext300_plan_frozen.md`, `cv_bilstm_ext300_plan_frozen.md`).
+- The six-fold plan (`outputs/cv_plan_frozen.md`) specified: primary metric = per-actor macro-F1 difference between the ordered and shuffled BiLSTM (mean over seeds), reported for all six actors with sign counts; accuracy secondary; fearful-class recall exploratory. The later comparisons are labelled **exploratory** below.
 - Raw FER scores are not scaled or thresholded; no human corrections.
 
 ## Results
@@ -80,7 +80,7 @@ Accuracy, mean over actors: logistic regression 0.472, MLP 0.535, shuffled BiLST
 What this suggests (exploratory, six actors):
 - Nearly all of the BiLSTM's gain over logistic regression is also obtained by a small nonlinear model on the **time-averaged** features. The ordered BiLSTM is +0.017 macro-F1 above the extended MLP on average, but the sign differs across actors (4 positive, 2 negative), and on accuracy it is a tie.
 - Frame order adds at most a small amount: ordered - shuffled is +0.018 macro-F1 and +0.009 accuracy, positive in 5 of 6 actors.
-- A paired error analysis (`outputs/error_analysis/report.md`) shows the model differences are driven by a few classes on a few actors, especially neutral (4 clips per actor, so each neutral F1 rests on 4 clips), plus seed-level churn: ordered vs shuffled disagree on about 8 clips per actor-seed, but only 2 clips differ in the same direction across all three seeds.
+- A paired error analysis (`outputs/error_analysis/report.md`) shows the model differences are driven by a few classes on a few actors, especially neutral (4 clips per actor, so each neutral F1 rests on 4 clips), plus seed-level churn. Averaged across actors and seeds, the ordered and shuffled BiLSTMs differed in correctness on 7.8 of 60 clips per actor: one model was correct and the other was wrong. The ordered model averaged 0.56 more correct predictions per 60 clips. Across all 360 clips, exactly two showed the same direction of difference in correctness across all three seeds: one consistently favored the ordered model and one consistently favored the shuffled model.
 
 ### 3. Initial single split (train 01-04, validation 05, test 06)
 
