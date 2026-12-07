@@ -1,0 +1,15 @@
+comparison,direction,actor,filename,true_label,wrong_preds
+ordered_vs_mlp,"ordered correct, mlp wrong",1,02-01-01-01-01-01-01.mp4,neutral,calm|calm|calm
+ordered_vs_mlp,"ordered correct, mlp wrong",3,02-01-01-01-01-01-03.mp4,neutral,angry|angry|angry
+ordered_vs_mlp,"ordered correct, mlp wrong",3,02-01-05-01-01-02-03.mp4,angry,disgust|disgust|disgust
+ordered_vs_mlp,"ordered correct, mlp wrong",3,02-01-08-02-01-02-03.mp4,surprised,fearful|fearful|fearful
+ordered_vs_mlp,"ordered correct, mlp wrong",5,02-01-03-02-01-01-05.mp4,happy,surprised|surprised|surprised
+ordered_vs_mlp,"ordered correct, mlp wrong",6,02-01-01-01-01-02-06.mp4,neutral,calm|calm|calm
+ordered_vs_mlp,"ordered correct, mlp wrong",6,02-01-01-01-02-01-06.mp4,neutral,calm|calm|calm
+ordered_vs_mlp,"ordered correct, mlp wrong",6,02-01-01-01-02-02-06.mp4,neutral,calm|calm|calm
+ordered_vs_mlp,"mlp correct, ordered wrong",2,02-01-02-02-01-02-02.mp4,calm,neutral|neutral|neutral
+ordered_vs_mlp,"mlp correct, ordered wrong",3,02-01-06-01-01-02-03.mp4,fearful,angry|surprised|sad
+ordered_vs_mlp,"mlp correct, ordered wrong",6,02-01-06-02-02-01-06.mp4,fearful,angry|disgust|surprised
+ordered_vs_mlp,"mlp correct, ordered wrong",6,02-01-06-02-02-02-06.mp4,fearful,angry|disgust|surprised
+ordered_vs_shuffled,"ordered correct, shuffled wrong",5,02-01-03-02-01-01-05.mp4,happy,fearful|surprised|surprised
+ordered_vs_shuffled,"shuffled correct, ordered wrong",6,02-01-06-02-02-01-06.mp4,fearful,angry|disgust|surprised

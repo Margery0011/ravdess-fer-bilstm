@@ -1,0 +1,8 @@
+fold,model,seed,best_epoch,val_loss,n_iter,converged
+1,baseline,,,,16.0,True
+1,ordered,0.0,33.0,1.2495695352554321,,
+1,ordered,1.0,48.0,1.1513710021972656,,
+1,ordered,2.0,19.0,1.4823665618896484,,
+1,shuffled,0.0,35.0,1.0463266372680664,,
+1,shuffled,1.0,48.0,1.3003404140472412,,
+1,shuffled,2.0,37.0,1.1624001264572144,,
