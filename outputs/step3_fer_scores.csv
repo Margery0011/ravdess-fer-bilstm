@@ -1,0 +1,11 @@
+t,frame_index,timestamp_s,face_detected,n_faces,selected_face_index,selected_rule,box_x,box_y,box_w,box_h,angry,disgust,fear,happy,sad,surprise,neutral,top_emotion,max_score
+0,0,0.0,True,1,0,largest_area,453,145,388,388,0.0,0.0,0.01,0.37,0.02,0.02,0.57,neutral,0.57
+1,11,0.367,True,1,0,largest_area,475,159,396,396,0.0,0.0,0.0,0.62,0.01,0.01,0.36,happy,0.62
+2,23,0.767,True,1,0,largest_area,465,142,406,406,0.03,0.0,0.08,0.25,0.09,0.31,0.25,surprise,0.31
+3,34,1.134,True,1,0,largest_area,432,134,409,409,0.01,0.0,0.03,0.29,0.05,0.35,0.28,surprise,0.35
+4,45,1.502,True,1,0,largest_area,416,135,398,398,0.03,0.0,0.42,0.0,0.18,0.37,0.0,fear,0.42
+5,57,1.902,True,1,0,largest_area,430,123,419,419,0.01,0.0,0.03,0.03,0.06,0.87,0.01,surprise,0.87
+6,68,2.269,True,1,0,largest_area,422,132,407,407,0.0,0.0,0.02,0.3,0.03,0.39,0.26,surprise,0.39
+7,79,2.636,True,1,0,largest_area,415,140,406,406,0.0,0.0,0.0,0.68,0.0,0.11,0.21,happy,0.68
+8,91,3.036,True,1,0,largest_area,416,133,411,411,0.0,0.0,0.0,0.88,0.0,0.03,0.1,happy,0.88
+9,102,3.403,True,1,0,largest_area,420,139,394,394,0.0,0.0,0.0,0.91,0.0,0.02,0.06,happy,0.91

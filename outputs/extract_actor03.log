@@ -1,0 +1,15 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796670473.302111 2410290 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796670474.721297 2410290 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+modality-02 clips found: 60
+  10/60 done  (7s)
+  20/60 done  (14s)
+  30/60 done  (21s)
+  40/60 done  (28s)
+  50/60 done  (35s)
+  60/60 done  (41s)
+
+saved to outputs/actor03  (41s total)
+unreadable clips: []

@@ -1,0 +1,6 @@
+# Raw data: RAVDESS videos/zips are large and licensed CC BY-NC-SA 4.0 -- download them yourself (see README)
+data/
+*.zip
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
